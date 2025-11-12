@@ -1,0 +1,23 @@
+name: sms_flutter
+description: A local-only SMS app demo using Hive and Telephony
+publish_to: 'none'
+version: 0.0.1
+
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^3.0.6
+  permission_handler: ^10.4.0
+  telephony: ^0.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
